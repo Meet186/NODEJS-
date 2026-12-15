@@ -1,0 +1,13 @@
+REST -> JSON 
+
+GET /users -> LIST ALL users
+
+GET /user/1 -> GET USER WITH ID 1
+GET /user/2 -> GET USER WITH ID 2
+
+
+POST /user -> CREATE A USER
+
+PATCH /user/1 -> EDIT USER WITH ID 1
+
+DELETE /user/1 -> DELETE USER WITH ID 1
