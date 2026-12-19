@@ -1,0 +1,10 @@
+{
+  "first_name": "Meet",
+  "last_name": "Solanki",
+  "email": "Meet@example.com",
+  "gender": "Male",
+  "_id": "6b2644a116bdc7896a6198fc",
+  "createdAt": "19-12-2026",
+  "updatedAt": "2026-12-19T08:47:29.949Z",
+  "__v": 0
+}
