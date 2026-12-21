@@ -1,0 +1,3 @@
+Authentication patterns  
+1 -> statefull -> which maintains state or data or server side
+2 -> stateless -> which has no state
