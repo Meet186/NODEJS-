@@ -16,9 +16,9 @@ async function handleUserlogin(req, res) {
     if(!user) {
        return res.render("login", {error: "Invalid email or password"});
     }
-    const sessionId = uuidv4();
-    setuser(sessionId, user);
-    res.cookie("sessionId", sessionId, {httpOnly: true});
+  
+    const token = setuser(user);
+    res.cookie("uid", token);
 
     return res.render("home");
     // Add login logic here
